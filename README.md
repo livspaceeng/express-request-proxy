@@ -1,4 +1,11 @@
-# express-request-proxy
+# @livspace/express-request-proxy
+
+Livspace's fork of [express-request-proxy](https://github.com/dvonlehman/express-request-proxy), used by platformweb.
+
+**To release:** raise `version` in `package.json` and `package-lock.json`, and merge to `master`. CI runs the tests and publishes the package to Google Artifact Registry (`livspace-artifacts/livspace-npm-private`). A version that is already published is skipped.
+
+**Don't merge to `errorhandlingv3`:** older platformweb builds install whatever that branch holds.
+
 
 [![NPM Version][npm-image]][npm-url]
 [![NPM Downloads][downloads-image]][downloads-url]
@@ -13,7 +20,7 @@ High performance streaming http request reverse proxy for [Express](http://expre
 
 ```js
 var redis = require("redis");
-var requestProxy = require("express-request-proxy");
+var requestProxy = require("@livspace/express-request-proxy");
 
 require("redis-streams")(redis);
 

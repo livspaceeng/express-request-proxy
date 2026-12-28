@@ -1,6 +1,6 @@
 {
-  "name": "express-request-proxy",
-  "version": "2.2.2",
+  "name": "@livspace/express-request-proxy",
+  "version": "2.3.0",
   "description": "Intelligent http proxy Express middleware",
   "main": "index.js",
   "scripts": {
@@ -11,7 +11,7 @@
   },
   "repository": {
     "type": "git",
-    "url": "https://github.com/dvonlehman/express-request-proxy"
+    "url": "git+https://github.com/livspaceeng/express-request-proxy.git"
   },
   "keywords": [
     "express",
@@ -52,5 +52,12 @@
     "shortid": "^2.2.8",
     "sinon": "^5.0.10",
     "supertest": "^3.1.0"
-  }
+  },
+  "publishConfig": {
+    "registry": "https://asia-south1-npm.pkg.dev/livspace-artifacts/livspace-npm-private/"
+  },
+  "files": [
+    "index.js",
+    "lib"
+  ]
 }
